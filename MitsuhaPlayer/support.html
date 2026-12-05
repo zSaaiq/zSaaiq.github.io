@@ -848,10 +848,10 @@
                 </strong>
 
                 <span
-                    data-de="Deine Nachricht geht persönlich an uns. Die Adresse wird erst sichtbar, wenn sich dein E-Mail-Programm öffnet."
-                    data-en="Your message goes to us personally. The address only becomes visible once your email app opens."
+                    data-de="Deine Nachricht geht persönlich an uns."
+                    data-en="Your message goes to us personally."
                 >
-                    Deine Nachricht geht persönlich an uns. Die Adresse wird erst sichtbar, wenn sich dein E-Mail-Programm öffnet.
+                    Deine Nachricht geht persönlich an uns.
                 </span>
 
             </div>
@@ -894,10 +894,10 @@
             </h2>
 
             <p
-                data-de="Fülle das Formular aus. Es öffnet anschließend dein E-Mail-Programm mit einer vorausgefüllten Nachricht an uns."
-                data-en="Fill out the form. It will then open your email app with a pre-filled message to us."
+                data-de="Fülle das Formular aus."
+                data-en="Fill out the form."
             >
-                Fülle das Formular aus. Es öffnet anschließend dein E-Mail-Programm mit einer vorausgefüllten Nachricht an uns.
+                Fülle das Formular aus.
             </p>
 
             <form id="supportForm" onsubmit="sendSupportMail(event)">
@@ -1023,19 +1023,8 @@
                         Nachricht senden
                     </span>
                 </button>
-
-                <p
-                    class="form-note"
-                    data-de="Dies öffnet dein Standard-E-Mail-Programm mit einer vorausgefüllten Nachricht an unser Support-Team."
-                    data-en="This opens your default email app with a pre-filled message to our support team."
-                >
-                    Dies öffnet dein Standard-E-Mail-Programm mit einer vorausgefüllten Nachricht an unser Support-Team.
-                </p>
-
             </form>
-
         </section>
-
     </main>
 
 
@@ -1061,10 +1050,6 @@
 
 
 <script>
-
-    // Die Adresse liegt nicht als Klartext im Quelltext, sondern wird erst
-    // beim Versenden zusammengesetzt, damit sie nicht einfach aus der Seite
-    // herauskopiert oder von Bots eingesammelt werden kann.
     function getSupportEmail() {
         const user = atob("a2V2aW4uZmVsaXg5MA==");
         const domain = atob("Z214LmRl");
